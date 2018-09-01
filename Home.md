@@ -1,2 +1,1 @@
-Welcome to the Mr.hide wiki!
 Dr. Hide is a service that reduces the damage caused by heat wave. Weather, local information, solar energy data, and past damage data to provide information on dangerous areas in the heat and information on the shelter in real time. It is implemented as a chat-bot, and if data is collected in the future, it will be possible for the advanced data business to be sold to insurance companies such as heat wave life insurance.
